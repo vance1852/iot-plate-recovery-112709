@@ -1,0 +1,117 @@
+{
+  "peers": [
+    "station",
+    "machine-a",
+    "machine-b",
+    "scan",
+    "receiver"
+  ],
+  "machines": [
+    {
+      "id": "machine-a",
+      "type": "M4"
+    },
+    {
+      "id": "machine-b",
+      "type": "M4"
+    }
+  ],
+  "plates": [
+    {
+      "id": "PL6",
+      "marks": [
+        "NW",
+        "SE"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "p-11",
+      "cells": [
+        "A",
+        "B"
+      ],
+      "layers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "seams": [
+        2,
+        4
+      ],
+      "support": "S1"
+    },
+    {
+      "id": "p-12",
+      "cells": [
+        "C"
+      ],
+      "layers": [
+        1,
+        2,
+        3
+      ],
+      "seams": [
+        2
+      ],
+      "support": "S1"
+    },
+    {
+      "id": "p-13",
+      "cells": [
+        "D"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "seams": [
+        2
+      ],
+      "support": "S2"
+    }
+  ],
+  "plate_geometry": {
+    "marks_mm": {
+      "NW": [
+        0,
+        0
+      ],
+      "SE": [
+        100,
+        100
+      ]
+    },
+    "position_error_mm": 0.5,
+    "cells_mm": {
+      "A": [
+        0,
+        0,
+        50,
+        50
+      ],
+      "B": [
+        50,
+        0,
+        100,
+        50
+      ],
+      "C": [
+        0,
+        50,
+        50,
+        100
+      ],
+      "D": [
+        50,
+        50,
+        100,
+        100
+      ]
+    }
+  }
+}
